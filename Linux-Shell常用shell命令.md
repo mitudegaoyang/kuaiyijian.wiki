@@ -57,3 +57,5 @@
 ##5、touch命令
 ###功能：创建一个空文件
 `touch aaa.txt  创建一个空文件，文件名为aaa.txt`<br>
+##网页链接:
+http://www.cnblogs.com/nezha/p/3239601.html
