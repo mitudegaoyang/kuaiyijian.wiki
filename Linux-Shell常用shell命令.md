@@ -36,3 +36,24 @@
 ###功能：建立链接。windows的快捷方式就是根据链接的原理来做的
 `ln source_path target_path 硬连接`<br>
 `ln -s source_path target_path 软连接`<br>
+<br><br>
+#二、查看文件内容命令
+##1、cat命令
+###显示文件的内容，和DOS的type相同
+`cat file　`<br>
+##2、more命令
+###功能：分页显示命令
+`more　file`<br>
+`more命令也可以通过管道符(|)与其他的命令一起使用,例如：`<br>
+`ps ux|more`<br>
+`ls|more`<br>
+##3、tail 命令
+###功能：显示文件的最后几行
+`tail -n 100 aaa.txt 显示文件aaa.txt文件的最后100行`<br>
+##4、vi命令
+`vi file　编辑文件file`<br>
+`vi 原基本使用及命令：`<br>
+`输入命令的方式为先按[ESC]键，然后输入:w(写入文件),:w!(不询问方式写入文件）,:wq保存并退出,:q退出,q!不保存退出`<br>
+##5、touch命令
+###功能：创建一个空文件
+`touch aaa.txt  创建一个空文件，文件名为aaa.txt`<br>
