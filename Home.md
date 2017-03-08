@@ -1,1 +1,1 @@
-Welcome to the kuaiyijian wiki!
+欢迎使用Git!
