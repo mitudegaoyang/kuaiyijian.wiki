@@ -1,5 +1,5 @@
-`$.ajax({                                        <br/>
-	type: 'GET',                             <br/>
+`$.ajax({`                                        <br/>
+	`type: 'GET',`                            <br/>
 	url: '999.php',                          <br/>
 	data: {uname:'Tom', age: 20},            <br/>
 	beforeSend: function(){                  <br/>
