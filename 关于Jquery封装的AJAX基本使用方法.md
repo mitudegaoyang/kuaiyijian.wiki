@@ -1,4 +1,4 @@
-$.ajax({
+$.ajax({<br>
 	type: 'GET',
 	url: '999.php',
 	data: {uname:'Tom', age: 20},
