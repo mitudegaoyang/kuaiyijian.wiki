@@ -6,16 +6,16 @@
 `})`<br>
 <br>
 `<html>`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;<head>`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<script src="js/jQuery.js"></script>`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;</head>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<head>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<script src="js/jQuery.js"></script>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</head>`<br>
 `<body>`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;<audio id="audio" src="song.mp3" autoplay="autoplay">`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;您的浏览器不支持audio标签。`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;</audio>`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;$(function(){`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$("#audio")[0].play();`<br>
-`&nbsp;&nbsp;&nbsp;&nbsp;})`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`<audio id="audio" src="song.mp3" autoplay="autoplay">`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`您的浏览器不支持audio标签。`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`</audio>`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`$(function(){`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`$("#audio")[0].play();`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`})`<br>
 `</body>`<br>
 `</html>`<br>
 `这里需要注意的是.play()方法是element的方法，所以需要dom节点。`<br>
