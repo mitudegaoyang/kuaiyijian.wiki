@@ -23,7 +23,7 @@
 `audioAutoPlay('Jaudio');`<br>
 刚才如果你第一个demo不能播放的童鞋可以再扫一扫测试下或者[点击查看demo>>](http://www.w3cmark.com/demo/html5-audio/index.html)（如果第一个demo已经测试正常的，这个肯定是正常的啦）<br><br>
 是不是听到声音了呢？！！解决方案就是这么简单。<br><br>
-##后语
+## 后语
 总结下吧，关于音乐自动播放的问题，现在可以分为三种：<br><br>
 1-支持audio的autoplay，大部分安卓机子的自带浏览器和微信，大部分的IOS微信（无需特殊解决）<br><br>
 2-不支持audio的autoplay，部分的IOS微信（本文提供的解决方案）<br><br>
