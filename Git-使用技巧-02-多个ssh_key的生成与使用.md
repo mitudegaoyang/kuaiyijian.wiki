@@ -18,13 +18,13 @@ ps.`Enter file in which to save the key (/c/Users/Lenovo/.ssh/id_rsa):'gaotianya
 ## 多个ssh_key的使用
 ### 在.ssh/下创建config文件 内容如下
 `Host github.com`<br>
-&nbsp;&nbsp;`HostName github.com`<br>
-`PreferredAuthentications publickey`<br>
-`IdentityFile ~/.ssh/id_rsa`<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;`HostName github.com`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`PreferredAuthentications publickey`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`IdentityFile ~/.ssh/id_rsa`<br><br>
 `Host my.github.com`<br>
-`HostName github.com`<br>
-`PreferredAuthentications publickey`<br>
-`IdentityFile ~/.ssh/my`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`HostName github.com`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`PreferredAuthentications publickey`<br>
+&nbsp;&nbsp;&nbsp;&nbsp;`IdentityFile ~/.ssh/my`<br>
 
 ### 借鉴文章链接
 #### [生成多个key](http://blog.csdn.net/u012365926/article/details/52293036)
