@@ -37,12 +37,16 @@ Ps.`如果出现Hi xxx!You've successfully authenticated 就说明连接成功�
 1、本地已经创建或已经clone到本地：<br>
 如下两种解决方法：<br>
 打开.Git/config文件<br>
-`#更改[remote "origin"]项中的url中的`
-`#my.github.com 对应上面配置的host`
-`[remote "origin"]`
+`#更改[remote "origin"]项中的url中的`<br>
+`#my.github.com 对应上面配置的host`<br>
+`[remote "origin"]`<br>
 &nbsp;&nbsp;&nbsp;&nbsp;`url = git@my.github.com:itmyline/blog.git`
 或者在Git Bash中提交的时候修改remote<br>
+`$ git remote rm origin`<br>
+`$ git remote add origin git@my.github.com:itmyline/blog.git`<br>
 2、clone仓库时对应配置host对应的账户<br>
+`#my.github.com对应一个账号`<br>
+`git clone git@my.github.com:username/repo.git`<br>
 ### 借鉴文章链接
 #### [生成多个key](http://blog.csdn.net/u012365926/article/details/52293036)
 #### [多个key之间切换](http://blog.csdn.net/itmyhome1990/article/details/42643233)
