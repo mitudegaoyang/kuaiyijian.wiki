@@ -1,11 +1,11 @@
-##通过css媒体查询来判断，当横屏时，弹出相应提示。
+## 通过css媒体查询来判断，当横屏时，弹出相应提示。
 `@media all and (orientation : landscape) { `<br>
 `/*横屏时代码*/`<br>
 `} `<br><br>
 `@media all and (orientation : portrait){ `<br>
 `/*竖屏时代码*/`<br>
 `} `<br><br>
-##浏览器自带属性
+## 浏览器自带属性
 `<!-- UC强制竖屏 -->`<br>
 `<meta name="screen-orientation" content="portrait">`<br><br>
 `<!-- QQ强制竖屏 -->`<br>
