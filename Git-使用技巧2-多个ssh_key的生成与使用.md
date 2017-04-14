@@ -1,12 +1,31 @@
-### 首先更改用户名以及邮箱地址
-`git config --global user.name "用户名"`<br>
-`git config --global user.email "注册邮箱"`<br>
-### 如果只有一个ssh
+## 生成多个ssh_key的方法
+### 首先输入用户名以及邮箱地址
+`git config --global user.name "Your Name"`<br>
+`git config --global user.email "Your Email Address"`<br>
+### 生成第一个ssh
 `ssh-keygen -t rsa -C "Your Email Address"`<br>
 ps.`ssh-keygen -t rsa -C "13683265113@163.com"`<br>
-### 如果有多个ssh需要加 -f 'Your Name' 加以区分
+### 生成第二个ssh
+#### 方法一:需要在指令后加 -f 'Your Name' 加以区分
 `ssh-keygen -t rsa -C “Your Email Address” -f 'Your Name'`<br>
-ps.`ssh-keygen -t rsa -C “gaotianyang@haomo-studio.com” -f 'gaotianyanghaomokeji'`<br>
-### 借鉴文章
+ps.`ssh-keygen -t rsa -C “gaotianyang@haomo-studio.com” -f 'gaotianyangHM'`<br>
+`(此时会在.ssh下生成gaotianyangHM & gaotianyangHM.pub)`
+#### 方法二:需要在指令执行后 在存储时起名字
+`ssh-keygen -t rsa -C "Your Email Address"`<br>
+`Enter file in which to save the key (/c/Users/Lenovo/.ssh/id_rsa):'Your Name'`<br>
+ps.`Enter file in which to save the key (/c/Users/Lenovo/.ssh/id_rsa):'gaotianyangHM'`<br>
+`(此时同样会在.ssh下生成gaotianyangHM & gaotianyangHM.pub)`
+## 多个ssh_key的使用
+### 在.ssh/下创建config文件 内容如下
+`Host github.com`<br>
+&nbsp;&nbsp;`HostName github.com`<br>
+`PreferredAuthentications publickey`<br>
+`IdentityFile ~/.ssh/id_rsa`<br><br>
+`Host my.github.com`<br>
+`HostName github.com`<br>
+`PreferredAuthentications publickey`<br>
+`IdentityFile ~/.ssh/my`<br>
+
+### 借鉴文章链接
 #### [生成多个key](http://blog.csdn.net/u012365926/article/details/52293036)
 #### [多个key之间切换](http://blog.csdn.net/itmyhome1990/article/details/42643233)
