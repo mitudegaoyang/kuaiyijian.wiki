@@ -28,8 +28,10 @@ Ps.`Enter file in which to save the key (/c/Users/Lenovo/.ssh/id_rsa):'gaotianya
 &nbsp;&nbsp;&nbsp;&nbsp;`IdentityFile ~/.ssh/my`<br><br>
 Ps.`Host名字随意，接下来会用到`
 ### 测试配置是否正确
-![测试图例1](http://img.blog.csdn.net/20150112154208092)
-![测试图例2](http://img.blog.csdn.net/20150112154217062)
+`ssh -T git@github.com`
+![测试图例1](http://img.blog.csdn.net/20150112154208092)<br>
+`ssh -T git@gaotianyangHM.github.com`
+![测试图例2](http://img.blog.csdn.net/20150112154217062)<br>
 Ps.`如果出现Hi xxx!You've successfully authenticated 就说明连接成功了`
 ### 借鉴文章链接
 #### [生成多个key](http://blog.csdn.net/u012365926/article/details/52293036)
