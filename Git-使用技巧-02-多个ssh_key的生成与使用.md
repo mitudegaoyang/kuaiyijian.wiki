@@ -47,6 +47,8 @@ Ps.`如果出现Hi xxx!You've successfully authenticated 就说明连接成功�
 #### 2、clone仓库时对应配置host对应的账户
 `#my.github.com对应一个账号`<br>
 `git clone git@my.github.com:username/repo.git`<br>
+Ps.`git clone git@HM.github.com:username/repo.git`<br>
+Ps.`git clone git@gtyHM.github.com:username/repo.git`<br>
 ### 借鉴文章链接
 #### [生成多个key](http://blog.csdn.net/u012365926/article/details/52293036)
 #### [多个key之间切换](http://blog.csdn.net/itmyhome1990/article/details/42643233)
