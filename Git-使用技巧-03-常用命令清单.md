@@ -92,153 +92,110 @@ Git的设置文件为`.gitconfig`，它可以在用户主目录下（全局配�
 `$ git branch -dr [remote/branch]`<br><br>
 
 ## 六、标签
-# 列出所有tag
-$ git tag
-
-# 新建一个tag在当前commit
-$ git tag [tag]
-
-# 新建一个tag在指定commit
-$ git tag [tag] [commit]
-
-# 删除本地tag
-$ git tag -d [tag]
-
-# 删除远程tag
-$ git push origin :refs/tags/[tagName]
-
-# 查看tag信息
-$ git show [tag]
-
-# 提交指定tag
-$ git push [remote] [tag]
-
-# 提交所有tag
-$ git push [remote] --tags
-
-# 新建一个分支，指向某个tag
-$ git checkout -b [branch] [tag]
+`# 列出所有tag`<br>
+`$ git tag`<br><br>
+`# 新建一个tag在当前commit`<br>
+`$ git tag [tag]`<br><br>
+`# 新建一个tag在指定commit`<br>
+`$ git tag [tag] [commit]`<br><br>
+`# 删除本地tag`<br>
+`$ git tag -d [tag]`<br><br>
+`# 删除远程tag`<br>
+`$ git push origin :refs/tags/[tagName]`<br><br>
+`# 查看tag信息`<br>
+`$ git show [tag]`<br><br>
+`# 提交指定tag`<br>
+`$ git push [remote] [tag]`<br><br>
+`# 提交所有tag`<br>
+`$ git push [remote] --tags`<br><br>
+`# 新建一个分支，指向某个tag`<br>
+`$ git checkout -b [branch] [tag]`<br>
 
 ## 七、查看信息
-# 显示有变更的文件
-$ git status
-
-# 显示当前分支的版本历史
-$ git log
-
-# 显示commit历史，以及每次commit发生变更的文件
-$ git log --stat
-
-# 搜索提交历史，根据关键词
-$ git log -S [keyword]
-
-# 显示某个commit之后的所有变动，每个commit占据一行
-$ git log [tag] HEAD --pretty=format:%s
-
-# 显示某个commit之后的所有变动，其"提交说明"必须符合搜索条件
-$ git log [tag] HEAD --grep feature
-
-# 显示某个文件的版本历史，包括文件改名
-$ git log --follow [file]
-$ git whatchanged [file]
-
-# 显示指定文件相关的每一次diff
-$ git log -p [file]
-
-# 显示过去5次提交
-$ git log -5 --pretty --oneline
-
-# 显示所有提交过的用户，按提交次数排序
-$ git shortlog -sn
-
-# 显示指定文件是什么人在什么时间修改过
-$ git blame [file]
-
-# 显示暂存区和工作区的差异
-$ git diff
-
-# 显示暂存区和上一个commit的差异
-$ git diff --cached [file]
-
-# 显示工作区与当前分支最新commit之间的差异
-$ git diff HEAD
-
-# 显示两次提交之间的差异
-$ git diff [first-branch]...[second-branch]
-
-# 显示今天你写了多少行代码
-$ git diff --shortstat "@{0 day ago}"
-
-# 显示某次提交的元数据和内容变化
-$ git show [commit]
-
-# 显示某次提交发生变化的文件
-$ git show --name-only [commit]
-
-# 显示某次提交时，某个文件的内容
-$ git show [commit]:[filename]
-
-# 显示当前分支的最近几次提交
-$ git reflog
+`# 显示有变更的文件`<br>
+`$ git status`<br><br>
+`# 显示当前分支的版本历史`<br>
+`$ git log`<br><br>
+`# 显示commit历史，以及每次commit发生变更的文件`<br>
+`$ git log --stat`<br><br>
+`# 搜索提交历史，根据关键词`<br>
+`$ git log -S [keyword]`<br><br>
+`# 显示某个commit之后的所有变动，每个commit占据一行`<br>
+`$ git log [tag] HEAD --pretty=format:%s`<br><br>
+`# 显示某个commit之后的所有变动，其"提交说明"必须符合搜索条件`<br>
+`$ git log [tag] HEAD --grep feature`<br><br>
+`# 显示某个文件的版本历史，包括文件改名`<br>
+`$ git log --follow [file]`<br>
+`$ git whatchanged [file]`<br><br>
+`# 显示指定文件相关的每一次diff`<br>
+`$ git log -p [file]`<br><br>
+`# 显示过去5次提交`<br>
+`$ git log -5 --pretty --oneline`<br><br>
+`# 显示所有提交过的用户，按提交次数排序`<br>
+`$ git shortlog -sn`<br><br>
+`# 显示指定文件是什么人在什么时间修改过`<br>
+`$ git blame [file]`<br><br>
+`# 显示暂存区和工作区的差异`<br>
+`$ git diff`<br><br>
+`# 显示暂存区和上一个commit的差异`<br>
+`$ git diff --cached [file]`<br><br>
+`# 显示工作区与当前分支最新commit之间的差异`<br>
+`$ git diff HEAD`<br><br>
+`# 显示两次提交之间的差异`<br>
+`$ git diff [first-branch]...[second-branch]`<br><br>
+`# 显示今天你写了多少行代码`<br>
+`$ git diff --shortstat "@{0 day ago}"`<br><br>
+`# 显示某次提交的元数据和内容变化`<br>
+`$ git show [commit]`<br><br>
+`# 显示某次提交发生变化的文件`<br>
+`$ git show --name-only [commit]`<br><br>
+`# 显示某次提交时，某个文件的内容`<br>
+`$ git show [commit]:[filename]`<br><br>
+`# 显示当前分支的最近几次提交`<br>
+`$ git reflog`<br>
 
 ## 八、远程同步
-# 下载远程仓库的所有变动
-$ git fetch [remote]
-
-# 显示所有远程仓库
-$ git remote -v
-
-# 显示某个远程仓库的信息
-$ git remote show [remote]
-
-# 增加一个新的远程仓库，并命名
-$ git remote add [shortname] [url]
-
-# 取回远程仓库的变化，并与本地分支合并
-$ git pull [remote] [branch]
-
-# 上传本地指定分支到远程仓库
-$ git push [remote] [branch]
-
-# 强行推送当前分支到远程仓库，即使有冲突
-$ git push [remote] --force
-
-# 推送所有分支到远程仓库
-$ git push [remote] --all
+`# 下载远程仓库的所有变动`<br>
+`$ git fetch [remote]`<br><br>
+`# 显示所有远程仓库`<br>
+`$ git remote -v`<br><br>
+`# 显示某个远程仓库的信息`<br>
+`$ git remote show [remote]`<br><br>
+`# 增加一个新的远程仓库，并命名`<br>
+`$ git remote add [shortname] [url]`<br><br>
+`# 取回远程仓库的变化，并与本地分支合并`<br>
+`$ git pull [remote] [branch]`<br><br>
+`# 上传本地指定分支到远程仓库`<br>
+`$ git push [remote] [branch]`<br><br>
+`# 强行推送当前分支到远程仓库，即使有冲突`<br>
+`$ git push [remote] --force`<br><br>
+`# 推送所有分支到远程仓库`<br>
+`$ git push [remote] --all`<br>
 
 ## 九、撤销
-# 恢复暂存区的指定文件到工作区
-$ git checkout [file]
-
-# 恢复某个commit的指定文件到暂存区和工作区
-$ git checkout [commit] [file]
-
-# 恢复暂存区的所有文件到工作区
-$ git checkout .
-
-# 重置暂存区的指定文件，与上一次commit保持一致，但工作区不变
-$ git reset [file]
-
-# 重置暂存区与工作区，与上一次commit保持一致
-$ git reset --hard
-
-# 重置当前分支的指针为指定commit，同时重置暂存区，但工作区不变
-$ git reset [commit]
-
-# 重置当前分支的HEAD为指定commit，同时重置暂存区和工作区，与指定commit一致
-$ git reset --hard [commit]
-
-# 重置当前HEAD为指定commit，但保持暂存区和工作区不变
-$ git reset --keep [commit]
-
-# 新建一个commit，用来撤销指定commit
-# 后者的所有变化都将被前者抵消，并且应用到当前分支
-$ git revert [commit]
-
-# 暂时将未提交的变化移除，稍后再移入
-$ git stash
-$ git stash pop
+`# 恢复暂存区的指定文件到工作区`<br>
+`$ git checkout [file]`<br><br>
+`# 恢复某个commit的指定文件到暂存区和工作区`<br>
+`$ git checkout [commit] [file]`<br><br>
+`# 恢复暂存区的所有文件到工作区`<br>
+`$ git checkout .`<br><br>
+`# 重置暂存区的指定文件，与上一次commit保持一致，但工作区不变`<br>
+`$ git reset [file]`<br><br>
+`# 重置暂存区与工作区，与上一次commit保持一致`<br>
+`$ git reset --hard`<br><br>
+`# 重置当前分支的指针为指定commit，同时重置暂存区，但工作区不变`<br>
+`$ git reset [commit]`<br><br>
+`# 重置当前分支的HEAD为指定commit，同时重置暂存区和工作区，与指定commit一致`<br>
+`$ git reset --hard [commit]`<br><br>
+`# 重置当前HEAD为指定commit，但保持暂存区和工作区不变`<br>
+`$ git reset --keep [commit]`<br><br>
+`# 新建一个commit，用来撤销指定commit`<br>
+`# 后者的所有变化都将被前者抵消，并且应用到当前分支`<br>
+`$ git revert [commit]`<br><br>
+`# 暂时将未提交的变化移除，稍后再移入`<br>
+`$ git stash`<br>
+`$ git stash pop`<br>
 
 ## 十、其他
-# 生成一个可供发布的压缩包
-$ git archive
+`# 生成一个可供发布的压缩包`<br>
+`$ git archive`<br>
