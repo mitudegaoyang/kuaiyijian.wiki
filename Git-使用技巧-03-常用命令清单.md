@@ -89,7 +89,7 @@ Git的设置文件为`.gitconfig`，它可以在用户主目录下（全局配�
 `$ git branch -d [branch-name]`<br><br>
 `# 删除远程分支`<br>
 `$ git push origin --delete [branch-name]`<br>
-`$ git branch -dr [remote/branch]`<br><br>
+`$ git branch -dr [remote/branch]`<br>
 
 ## 六、标签
 `# 列出所有tag`<br>
