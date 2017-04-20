@@ -28,7 +28,7 @@ Git的设置文件为`.gitconfig`，它可以在用户主目录下（全局配�
 `$ git config [--global] user.name "[name]"`<br>
 `$ git config [--global] user.email "[email address]"`<br>
 
-## 增加/删除文件
+## 三、增加/删除文件
 `# 添加指定文件到暂存区`<br>
 `$ git add [file1] [file2] ...`<br><br>
 `# 添加指定目录到暂存区，包括子目录`<br>
